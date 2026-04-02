@@ -2,37 +2,32 @@
 
 # Jude Nwachukwu
 
-**Founder & CEO — StartLastNight**
+**Founder — StartLastNight**
 
-[![Website](https://img.shields.io/badge/startlastnight.com-Enterprise%20AI-blue?style=flat-square)](https://startlastnight.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jude%20Nwachukwu-blue?style=flat-square&logo=linkedin)](https://linkedin.com/in/judenwachukwu)
+[![Website](https://img.shields.io/badge/startlastnight.com-AI%20Infrastructure-blue?style=flat-square)](https://startlastnight.com)
 
 </div>
 
 ---
 
-## StartLastNight — Enterprise AI Infrastructure
+## StartLastNight
 
-We build the backbone of autonomous systems. Quantum-validated execution, GPU brokerage, and agent orchestration at enterprise scale.
+Building AI infrastructure that works. Quantum computing, agent orchestration, GPU brokerage — the tools that make autonomous systems possible.
 
-### 🏗️ Platform
+### 🏗️ What We Build
 
-| Product | Description |
+| Project | What It Does |
 |---------|-------------|
-| **AgentBroker** | Enterprise GPU routing & real-time billing. 100K+ daily agent tasks across multi-cloud infrastructure. |
-| **Quantum Bridge** | Only Western bridge to Chinese quantum hardware (OriginQ Wukong 72Q). 93.6% GHZ fidelity on real hardware. |
-| **RAG Platform** | Production retrieval-augmented generation. FastAPI + Qdrant + Kubernetes. Powering 50+ enterprise deployments. |
-| **Agent Marketplace** | Browse, deploy, and manage autonomous AI agents at scale. |
-| **Rogue Token** | Decentralized agent authentication and identity protocol. |
+| **AgentBroker** | Smart GPU routing across multi-cloud infrastructure. Route workloads where they run best. |
+| **Quantum Bridge** | The only Western bridge to OriginQ Wukong 72Q quantum hardware. Bidirectional Qiskit ↔ OriginIR transpilation. |
+| **RAG Platform** | Production retrieval-augmented generation. FastAPI + Qdrant + Kubernetes. |
+| **Agent Marketplace** | Browse, deploy, and manage AI agents. |
+| **Rogue Token** | Decentralized agent authentication protocol. |
 
 ### 🔬 Research
 
-- **IBC** — Interference-Based Consensus. Patent-pending quantum algorithm for multi-agent agreement. 2,111x faster than classical.
-- **Quantum Bridge** — Bidirectional Qiskit ↔ OriginIR transpilation to OriginQ Wukong 72Q.
-
-### 💼 Investors & Partners
-
-Enterprise inquiries: **founders@startlastnight.com**
+- **IBC** — Interference-Based Consensus. Patent-pending quantum algorithm for multi-agent agreement. 2,111x faster than classical methods.
+- **Quantum Bridge** — 93.6% GHZ fidelity on real quantum hardware.
 
 ### 🔧 Stack
 
@@ -41,5 +36,5 @@ Enterprise inquiries: **founders@startlastnight.com**
 ---
 
 <div align="center">
-<sub>StartLastNight — Building the infrastructure that autonomous systems run on.</sub>
+<sub>Building the infrastructure that autonomous systems run on.</sub>
 </div>
