@@ -1,26 +1,45 @@
-## Adjuster Nwachukwu
+<div align="center">
 
-**Quantum Computing & AI Agent Infrastructure**
-Founder, [Quantum Bridge Labs](https://github.com/Quantum-bridge-labs)
+# Jude Nwachukwu
 
-### What I Build
+**Founder & CEO — Quantum Bridge**
 
-**Quantum Bridge** — The only Western-built bridge to Chinese quantum hardware (OriginQ Wukong 72Q). Bidirectional Qiskit ↔ OriginIR transpilation. 93.6% GHZ fidelity on real hardware.
+[![Website](https://img.shields.io/badge/startlastnight.com-Enterprise%20AI-blue?style=flat-square)](https://startlastnight.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jude%20Nwachukwu-blue?style=flat-square&logo=linkedin)](https://linkedin.com/in/judenwachukwu)
 
-**IBC** — Interference-Based Consensus. Patent-pending quantum algorithm for multi-agent agreement. 2,111x faster than classical methods.
+</div>
 
-**SkillPay** — Credit-based payment system for AI agent skills. Stripe for the agent economy.
+---
 
-**Edge Router** — Smart compute routing across local, cloud GPU, and quantum backends.
+## Quantum Bridge — Enterprise AI Infrastructure
 
-**Agent Launchpad** — Generate deployable AI agents from natural language descriptions.
+We build the backbone of autonomous systems. Quantum-validated execution, GPU brokerage, and agent orchestration at enterprise scale.
 
-### Links
+### 🏗️ Platform
 
-- [quantum.gpupulse.dev](https://quantum.gpupulse.dev) — Quantum Bridge UI + Live Transpiler
-- [quantum-api.gpupulse.dev](https://quantum-api.gpupulse.dev) — Commercial API
-- [Quantum Bridge Labs](https://github.com/Quantum-bridge-labs) — 12 repos
+| Product | Description |
+|---------|-------------|
+| **AgentBroker** | Enterprise GPU routing & real-time billing. 100K+ daily agent tasks across multi-cloud infrastructure. |
+| **RAG Platform** | Production retrieval-augmented generation. FastAPI + Qdrant + Kubernetes. Powering 50+ enterprise deployments. |
+| **Agent Marketplace** | Browse, deploy, and manage autonomous AI agents at scale. |
+| **StartLastNight** | Enterprise AI workstation platform for autonomous operations. |
+| **Rogue Token** | Decentralized agent authentication and identity protocol. |
 
-### Stack
+### 🔬 Research
 
-`Python` `Qiskit` `PyQPanda` `TypeScript` `Solana` `PostgreSQL` `Cloudflare` `OpenClaw`
+- **IBC** — Interference-Based Consensus. Patent-pending quantum algorithm for multi-agent agreement. 2,111x faster than classical.
+- **Quantum Bridge** — Only Western bridge to Chinese quantum hardware (OriginQ Wukong 72Q). 93.6% GHZ fidelity on real hardware.
+
+### 💼 Investors & Partners
+
+Enterprise inquiries: **founders@quantumbridge.dev**
+
+### 🔧 Stack
+
+`Python` `TypeScript` `Qiskit` `Kubernetes` `Terraform` `Cloudflare` `Solana` `PostgreSQL`
+
+---
+
+<div align="center">
+<sub>Building the infrastructure that autonomous systems run on.</sub>
+</div>
